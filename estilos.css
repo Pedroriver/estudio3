@@ -1,0 +1,178 @@
+* {  margin: 0px; 
+ padding: 0px; 
+} #cabeceralogo {  display: flex; 
+ justify-content: center; 
+ width: 96%; 
+ height: 100px; 
+ padding: 0% 2%; 
+ background-color: #a9b095; 
+} #cabeceralogo > div {  flex: 1; 
+ max-width: 940px; 
+ padding-top: 45px; 
+} #cabeceralogo h1 {  font: bold 44px Arial, sans-serif; 
+ color: #0b2225e4; 
+}
+#menuprincipal {  display: flex; 
+ justify-content: center; 
+ width: 96%; 
+ height: 50px; 
+ padding: 0% 2%; 
+ background-color: #41862d; 
+ border-top: 1px solid #0a1114; 
+ border-bottom: 1px solid #07a4e7; 
+} #menuprincipal > div {  flex: 1; 
+ max-width: 960px; 
+} #menuprincipal li {  display: inline-block; 
+ height: 35px; 
+ padding: 15px 10px 0px 10px; 
+ margin-right: 5px; 
+} #menuprincipal li:hover {  background-color: #1a1118; 
+} #menuprincipal a {  font: bold 18px Arial, sans-serif; 
+ color: #333333; 
+ text-decoration: none; 
+}
+main {  display: flex; 
+ justify-content: center;
+width: 96%; 
+ padding: 2%; 
+ background-image: url("fondo.png"); 
+} main > div {  display: flex; 
+ flex: 1; 
+ max-width: 960px; 
+} #articulosprincipales {  flex: 1; 
+ margin-right: 20px; 
+ padding-top: 30px; 
+ background-color: #2f62e4; 
+ border-radius: 10px; 
+} #infoadicional {  width: 280px; 
+ padding: 20px; 
+ background-color: #99839e; 
+ border-radius: 10px; 
+} #infoadicional h1 {  font: bold 18px Arial, sans-serif; 
+ color: #333333; 
+ margin-bottom: 15px; 
+}
+article {  position: relative; 
+ padding: 0px 40px 20px 40px; 
+} article time {  display: block; 
+ position: absolute; 
+ top: -5px; 
+ left: -70px; 
+ width: 80px; 
+ padding: 15px 5px; 
+ background-color: #094660; 
+ box-shadow: 3px 3px 5px rgba(100, 100, 100, 0.7); 
+ border-radius: 5px; 
+} .numerodia {  font: bold 36px Verdana, sans-serif; 
+ color: #9c6161;
+text-align: center; 
+} .nombredia {  font: 12px Verdana, sans-serif; 
+ color: #886d6d; 
+ text-align: center; 
+} article h1 {  margin-bottom: 5px; 
+ font: bold 30px Georgia, sans-serif; 
+} article p {  font: 18px Georgia, sans-serif; 
+} figure {  margin: 10px 0px; 
+} figure img {  max-width: 98%; 
+ padding: 1%; 
+ border: 1px solid; 
+}
+#pielogo {  display: flex; 
+ justify-content: center; 
+ width: 96%; 
+ padding: 2%; 
+ background-color: #0F76A0; 
+} #pielogo > div {  display: flex; 
+ flex: 1; 
+ max-width: 960px; 
+ background-color: #9FC8D9; 
+ border-radius: 10px; 
+} .seccionpie {  flex: 1; 
+ padding: 25px; 
+} 
+.seccionpie h1 
+ font: bold 20px Arial, sans-serif; 
+
+ .seccionpie p { 
+ margin-top: 5px; 
+ border: 2px solid rgb(12, 12, 15); width: 90%;
+}
+.seccionpie a {  
+ font: bold 16px Arial, sans-serif; 
+ color: #666666; 
+ text-decoration: none; 
+}
+/* ---------- Reset básico ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  line-height: 1.6;
+  color: #222;
+  background: #f4f1ea;
+}
+img { max-width: 100%; height: auto; display: block; }
+figure { margin: 1rem 0; }
+
+/* Cabecera */
+#cabeceralogo {
+  background: #3b2f2f;
+  color: #fff;
+  text-align: center;
+  padding: 1.2rem 1rem;
+}
+#cabeceralogo h1 {
+  margin: 0;
+  font-size: clamp(1.4rem, 5vw, 2.4rem);
+}
+
+/* Menú */
+#menuprincipal { background: #7a5c3e; }
+#menuprincipal ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+#menuprincipal a {
+  display: block;
+  padding: .9rem 1rem;
+  color: #fff;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(255,255,255,.15);
+}
+#menuprincipal a:hover, a:focus { background: rgba(0,0,0,.2); }
+
+/* Layout */
+main { padding: 1rem; }
+.contenedor { display: flex; flex-direction: column; gap: 1.5rem; }
+
+article {
+  background: #fff;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 1px 4px rgba(0,0,0,.08);
+}
+article h1 { font-size: clamp(1.15rem, 4.5vw, 1.6rem); margin-top: 0; }
+
+.fecha { display: flex; align-items: baseline; gap: .6rem; margin-bottom: .8rem; }
+.numerodia { font-size: 2rem; font-weight: 700; color: #7a5c3e; line-height: 1; }
+.nombredia { text-transform: uppercase; letter-spacing: .1em; font-size: .8rem; color: #8a7a6a; }
+
+#infoadicional { background: #fff; padding: 1rem; border-radius: 8px; }
+#infoadicional hr { border: 0; border-top: 1px solid #ddd; margin: 1rem 0; }
+
+/* Botón volver */
+.btn-volver { display: inline-block; margin: 1rem 0; padding: .7rem 1.2rem; background: #7a5c3e; color:#fff; text-decoration:none; border-radius: 6px; }
+
+/* ---------- Escritorio ---------- */
+@media (min-width: 768px) {
+  #menuprincipal ul { flex-direction: row; flex-wrap: wrap; justify-content: center; }
+  #menuprincipal a { border-bottom: none; }
+  .contenedor { flex-direction: row; align-items: flex-start; }
+  #articulosprincipales { flex: 3 1 0; min-width: 0; }
+  #infoadicional { flex: 1 1 260px; position: sticky; top: 1rem; }
+  main { padding: 2rem; max-width: 1200px; margin: 0 auto; }
+}
